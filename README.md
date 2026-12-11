@@ -162,9 +162,9 @@ Organization ✦ <a href="https://github.com/devdisplay"><strong>GitHub</strong>
 
   <td align="center" style="padding: 20px; width: 70%;">
       <p><strong>Invited you to be part of the First Display for Developers.</p>
-      <img src="https://www.devdisplay.org/DDColorLOGO.png" alt="DevDisplay Logo" height="40" />
+      <img src="https://devdisplay.2clabs.tech/DDColorLOGO.png" alt="DevDisplay Logo" height="40" />
       <br><br>
-      <a href="https://www.devdisplay.org/" target="_blank">
+      <a href="https://devdisplay.2clabs.tech/" target="_blank">
         <img src="https://img.shields.io/badge/Add%20Your%20Profile-007BFF?style=for-the-badge&logo=devdotto&logoColor=white" alt="Add Your Profile"/>
       </a>
   </td>
